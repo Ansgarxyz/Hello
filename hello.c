@@ -8,7 +8,7 @@ int main(){
     printf("Nombre: ");
     scanf("%49s", nombre);
     printf("\nInicial Apellido:");
-    scanf("%c", &inicial);
+    scanf(" %c", &inicial); // Espacio para ignorar el  'Enter' anterior
     printf("Introduce  tu edad");
     scanf("%d", &edad);
    
