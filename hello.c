@@ -8,14 +8,14 @@ int main(){
     float altura;
     printf("Nombre: ");
     scanf("%49s", nombre);
-    printf("\nInicial Apellido:");
+    printf("Inicial Apellido:");
     scanf(" %c", &inicial); // Espacio para ignorar el  'Enter' anterior
-    printf("\nIntroduce  tu edad");
+    printf("Introduce  tu edad:");
     scanf("%d", &edad);
-    printf("\nIntroduce altura (ejemplo 1.67)");
+    printf("Introduce altura (ejemplo 1.67):");
     scanf("%f", &altura);
    
-    printf("\nHola %s %c con edad %d\n", nombre,inicial, edad);
+    printf("\nHola %s %c con edad %d y altura %.2f\n", nombre,inicial, edad,altura);
   
 
     return 0;
