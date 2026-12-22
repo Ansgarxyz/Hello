@@ -5,9 +5,12 @@ int main(){
     char nombre[50];
     char inicial;
     int edad;
-    scanf("Nombre: ", nombre);
-    scanf("Inicial Apellido:", &inicial);
-    scanf("Edad: ", &edad);
+    printf("Nombre: ");
+    scanf("%49s", nombre);
+    printf("\nInicial Apellido:");
+    scanf("%c", &inicial);
+    printf("Introduce  tu edad");
+    scanf("%d", &edad);
    
     printf("\nHola %s %c con edad %d\n", nombre,inicial, edad);
   
