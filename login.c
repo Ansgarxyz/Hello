@@ -2,4 +2,5 @@
 
 int main(){
     printf("login");
+    return 1;
 }
